@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "1.2.12",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.12/iGOT.apk",
-  "sha256": "2c343e0dc91166e26e190394841d3d68c7931ece16b6e6377f23ac1cd893dc7c",
+  "versionCode": 19,
+  "versionName": "1.2.13",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.13/iGOT.apk",
+  "sha256": "efa5c21ef078f5c73679b88fbea241c2d566a12fd0caf96a806d1503744d1de8",
   "rozmiar": 23445398,
   "opisZmian": [
-    "Nowy wyglad mapy nocnej iGOT Koncepcja: gleboki granat, subtelne budynki i pokrycie terenu, stopniowane drogi, tarcze numerow drog (online i offline)"
+    "Powrót układu prowadzenia do projektu A2: baner z zieloną strzałką i kolumną droga-zjazd-kierunek, łukowy prędkościomierz z plakietką profilu, pełny dolny pasek informacyjny, poziomy pasek postępu na dole ze wszystkimi znacznikami; naprawa pobierania parkingów i zdarzeń (zapytania korytarzowe Overpass + ponowna próba); styl mapy bez zmian"
   ]
 }
