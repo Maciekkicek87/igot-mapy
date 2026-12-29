@@ -1,10 +1,10 @@
 {
-  "versionCode": 26,
-  "versionName": "1.2.20",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.20/iGOT.apk",
-  "sha256": "5738ef6a7afdaa021689d7112f7bc729623028ddb756747d3dd8252099241ac8",
-  "rozmiar": 23461782,
+  "versionCode": 27,
+  "versionName": "1.2.21",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.21/iGOT.apk",
+  "sha256": "2f6fc37893e798446c5f7cbc01dc2e0dcb152b20536af0593607b481c1356d7f",
+  "rozmiar": 23474070,
   "opisZmian": [
-    "Kursor obraca sie razem z droga: obrot z azymutu trasy w prowadzeniu i wygladzonego kursu w jezdzie swobodnej, plynna interpolacja katowa na obu silnikach mapy"
+    "TomTom: klucz API wpisywany w aplikacji (ustawienia Dane i mapy), wybor dostawcy map i tras OSM/TomTom, routing ciezarowy i ruch na zywo TomTom, mapy TomTom (dzien/noc), automatyczny fallback do OSM przy blednym kluczu lub braku sieci"
   ]
 }
