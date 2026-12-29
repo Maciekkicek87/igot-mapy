@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "1.2.14",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.14/iGOT.apk",
-  "sha256": "49d014598d5a5f6fb5474f45dfa164953b30b59f1eb2e3089195068a459a5341",
+  "versionCode": 21,
+  "versionName": "1.2.15",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.15/iGOT.apk",
+  "sha256": "73fae70840ddd45a57033011c132a3f01ff84cd486efaacbbd6be23ebfa6e584",
   "rozmiar": 23449494,
   "opisZmian": [
-    "Menu prowadzenia pod jedna ikona (Zglos osobno), naprawa pobierania parkingow i zdarzen na pasek postepu (wspolny klient Overpass: serializacja, POST, mirror zapasowy, liczniki w logu)"
+    "Poprawka awarii przy pobieraniu map (blad formatowania postepu); parkingi i stacje paliw na pasku postepu tylko przy samej trasie (250 m); prowadzenie domyslnie poziome w 3D (migracja ustawien)"
   ]
 }
