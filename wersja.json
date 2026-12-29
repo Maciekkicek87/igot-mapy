@@ -1,11 +1,12 @@
 {
-  "versionCode": 13,
-  "versionName": "1.2.7",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.7/iGOT.apk",
-  "sha256": "90a7f413ff3de2634490db4dfdf2fdbc2b3bc90b6cb72241f2379c9f84d90297",
-  "rozmiar": 23404210,
+  "versionCode": 14,
+  "versionName": "1.2.8",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.8/iGOT.apk",
+  "sha256": "ea71546858e20c425151f03322a4f7ee20879447505b501c6def1fc343371665",
+  "rozmiar": 23404364,
   "opisZmian": [
-    "Nowy układ ekranu prowadzenia wg zaakceptowanej koncepcji: szklane panele, pasek postępu pionowo po lewej, czas i odległość jako osobna pastylka",
-    "Przycisk Zdarzenia w prawej kolumnie; z dolnego paska usunięte przyciski Zdarzenia, Czas pracy i Głos"
+    "Pasek postępu przeniesiony pionowo na lewą stronę",
+    "Usunięty widok węzła, zostaje sam widok manewru",
+    "Centeruj jako okrągły przycisk w prawej kolumnie"
   ]
 }
