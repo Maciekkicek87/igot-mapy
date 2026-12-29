@@ -1,10 +1,10 @@
 {
-  "versionCode": 21,
-  "versionName": "1.2.15",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.15/iGOT.apk",
-  "sha256": "73fae70840ddd45a57033011c132a3f01ff84cd486efaacbbd6be23ebfa6e584",
-  "rozmiar": 23449494,
+  "versionCode": 22,
+  "versionName": "1.2.16",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.16/iGOT.apk",
+  "sha256": "de609fc5f9760a0bae6bed783c2e06977d32c38f98941eb81a64c4dae9fa9013",
+  "rozmiar": 23453590,
   "opisZmian": [
-    "Poprawka awarii przy pobieraniu map (blad formatowania postepu); parkingi i stacje paliw na pasku postepu tylko przy samej trasie (250 m); prowadzenie domyslnie poziome w 3D (migracja ustawien)"
+    "Prowadzenie pelne 3D z horyzontem: kamera 69 stopni (suwak do 75), gradient nieba nad horyzontem i mgla dystansowa, budynki 3D od zoomu 15 z przelacznikiem w ustawieniach mapy, odswiezone szklo paneli i menu"
   ]
 }
