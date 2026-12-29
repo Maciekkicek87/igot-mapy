@@ -1,11 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "1.2.9",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.9/iGOT.apk",
-  "sha256": "147ea814e783433828c4bdb7fa01d2e2182c1e1a276ec03373b332bb1df88946",
+  "versionCode": 16,
+  "versionName": "1.2.10",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.10/iGOT.apk",
+  "sha256": "ee8484137be72342aeb2f05d091d6c8428dba5b9f6ff591a3ce2471cf7bf0b7e",
   "rozmiar": 23416652,
   "opisZmian": [
-    "Ekran prowadzenia odwzorowany z projektu: ciemna mapa, swiecaca trasa z kolorowymi utrudnieniami, lukowy predkosciomierz, pasek postepu na dole",
-    "Naprawione pobieranie map z katalogu serwera"
+    "Poprawka awarii przy starcie (predkosciomierz lukowy)"
   ]
 }
