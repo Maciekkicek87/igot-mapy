@@ -1,12 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "1.2.8",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.8/iGOT.apk",
-  "sha256": "ea71546858e20c425151f03322a4f7ee20879447505b501c6def1fc343371665",
-  "rozmiar": 23404364,
+  "versionCode": 15,
+  "versionName": "1.2.9",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.9/iGOT.apk",
+  "sha256": "147ea814e783433828c4bdb7fa01d2e2182c1e1a276ec03373b332bb1df88946",
+  "rozmiar": 23416652,
   "opisZmian": [
-    "Pasek postępu przeniesiony pionowo na lewą stronę",
-    "Usunięty widok węzła, zostaje sam widok manewru",
-    "Centeruj jako okrągły przycisk w prawej kolumnie"
+    "Ekran prowadzenia odwzorowany z projektu: ciemna mapa, swiecaca trasa z kolorowymi utrudnieniami, lukowy predkosciomierz, pasek postepu na dole",
+    "Naprawione pobieranie map z katalogu serwera"
   ]
 }
