@@ -1,0 +1,13 @@
+{
+  "versionCode": 10,
+  "versionName": "1.2.4",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.4/iGOT.apk",
+  "sha256": "f64edfb1afa8320d38ecbdbf09c0b95325e4bdc98bd0387e947bfa73489ac8eb",
+  "rozmiar": 23404059,
+  "opisZmian": [
+    "Aktualizacje aplikacji z serwera w aplikacji",
+    "Naprawione automatyczne przełączanie dzień/noc",
+    "Ikony ekranu prowadzenia trzymają swoje miejsca",
+    "Ekran nie gaśnie, gdy aplikacja działa"
+  ]
+}
