@@ -1,10 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "1.2.11",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.11/iGOT.apk",
-  "sha256": "c0445febebf31e79765abec0ed7a5e5ceb3d17960258ae48fb4c33497e65e971",
-  "rozmiar": 23429014,
+  "versionCode": 18,
+  "versionName": "1.2.12",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.12/iGOT.apk",
+  "sha256": "2c343e0dc91166e26e190394841d3d68c7931ece16b6e6377f23ac1cd893dc7c",
+  "rozmiar": 23445398,
   "opisZmian": [
-    "Ekran prowadzenia jak na koncepcji A4: smukła pionowa szyna postępu po lewej (tylko najbliższe znaczniki z km), wyśrodkowana pastylka PRZYJAZD/POZOSTAŁO/CZAS JAZDY, większy łukowy prędkościomierz połączony ze znakiem limitu, baner z wielką białą strzałką i tarczami dróg, podpisy w prawej kolumnie, kursor ciężarówki z góry, plakietka profilu w prawym górnym rogu. NOWOŚĆ: trasy alternatywne w czasie nawigacji (przycisk Trasy w prawej kolumnie)."
+    "Nowy wyglad mapy nocnej iGOT Koncepcja: gleboki granat, subtelne budynki i pokrycie terenu, stopniowane drogi, tarcze numerow drog (online i offline)"
   ]
 }
