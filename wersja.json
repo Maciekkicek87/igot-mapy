@@ -1,11 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "1.2.5",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.5/iGOT.apk",
-  "sha256": "e75edc27fd2bb48981eff94cc6d2388a392c28cafc6d5f48f0a9031b63a0a8f5",
+  "versionCode": 12,
+  "versionName": "1.2.6",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.6/iGOT.apk",
+  "sha256": "7ea80af74eb7f3be60f948e5908171988fe5bd7fda84a79446207edaaac7b7e7",
   "rozmiar": 23404059,
   "opisZmian": [
-    "Prędkościomierz trzyma swoje miejsce na dole ekranu, chipy już na niego nie nachodzą",
-    "Osobne włączniki: pogoda, asystent czasu pracy, profil pojazdu"
+    "Ustawienia posegregowane na kategorie: Wygląd, Mapa i wyświetlacz, Elementy podczas jazdy, Prowadzenie i dźwięk, Układ ekranu, Dane i mapy, Aplikacja"
   ]
 }
