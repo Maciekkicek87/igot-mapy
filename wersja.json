@@ -1,10 +1,11 @@
 {
-  "versionCode": 27,
-  "versionName": "1.2.21",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.21/iGOT.apk",
-  "sha256": "2f6fc37893e798446c5f7cbc01dc2e0dcb152b20536af0593607b481c1356d7f",
+  "versionCode": 28,
+  "versionName": "1.2.22",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.22/iGOT.apk",
+  "sha256": "e5f460853e7b2c21eed6bdb0d03b109f5c5af1ce43d4e5c9493b5a4fa047950a",
   "rozmiar": 23474070,
   "opisZmian": [
-    "TomTom: klucz API wpisywany w aplikacji (ustawienia Dane i mapy), wybor dostawcy map i tras OSM/TomTom, routing ciezarowy i ruch na zywo TomTom, mapy TomTom (dzien/noc), automatyczny fallback do OSM przy blednym kluczu lub braku sieci"
+    "TomTom jako domyslny dostawca map i tras",
+    "Wystarczy wkleic klucz API TomTom w Ustawieniach (Dane i mapy)"
   ]
 }
