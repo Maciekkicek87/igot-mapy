@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "1.2.17",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.17/iGOT.apk",
-  "sha256": "de5536cdc696095582787111a7d9df52d8ae0ed96a0ff9f2b2cb708591a9aaaf",
+  "versionCode": 24,
+  "versionName": "1.2.18",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.18/iGOT.apk",
+  "sha256": "819e7bea1709ad71e44da7a22cd390ed9233f013f71c6534d02128530a83d03e",
   "rozmiar": 23453590,
   "opisZmian": [
-    "Dociaganie kursora do trasy (map matching), parkingi tylko dla ciezarowek"
+    "Mocniejsze 3D: nachylenie kamery do limitu silnika (60 st.), budynki 3D od zoomu 14, czytelna ekstruzja w dzien"
   ]
 }
