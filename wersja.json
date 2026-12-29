@@ -1,10 +1,10 @@
 {
-  "versionCode": 24,
-  "versionName": "1.2.18",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.18/iGOT.apk",
-  "sha256": "819e7bea1709ad71e44da7a22cd390ed9233f013f71c6534d02128530a83d03e",
-  "rozmiar": 23453590,
+  "versionCode": 25,
+  "versionName": "1.2.19",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.19/iGOT.apk",
+  "sha256": "0213ca8f6b52750d9ffd4c2863b7bb929f457faf31b9058cc3d1469d18b149c9",
+  "rozmiar": 23461782,
   "opisZmian": [
-    "Mocniejsze 3D: nachylenie kamery do limitu silnika (60 st.), budynki 3D od zoomu 14, czytelna ekstruzja w dzien"
+    "Kursor trzyma droge takze w jezdzie swobodnej: zamrozenie pozycji na postoju (koniec dryfu GPS), wygladzanie fixow i dociaganie do najblizszej drogi (Valhalla /locate)"
   ]
 }
