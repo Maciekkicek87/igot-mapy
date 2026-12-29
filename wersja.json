@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "1.2.13",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.13/iGOT.apk",
-  "sha256": "efa5c21ef078f5c73679b88fbea241c2d566a12fd0caf96a806d1503744d1de8",
-  "rozmiar": 23445398,
+  "versionCode": 20,
+  "versionName": "1.2.14",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.14/iGOT.apk",
+  "sha256": "49d014598d5a5f6fb5474f45dfa164953b30b59f1eb2e3089195068a459a5341",
+  "rozmiar": 23449494,
   "opisZmian": [
-    "Powrót układu prowadzenia do projektu A2: baner z zieloną strzałką i kolumną droga-zjazd-kierunek, łukowy prędkościomierz z plakietką profilu, pełny dolny pasek informacyjny, poziomy pasek postępu na dole ze wszystkimi znacznikami; naprawa pobierania parkingów i zdarzeń (zapytania korytarzowe Overpass + ponowna próba); styl mapy bez zmian"
+    "Menu prowadzenia pod jedna ikona (Zglos osobno), naprawa pobierania parkingow i zdarzen na pasek postepu (wspolny klient Overpass: serializacja, POST, mirror zapasowy, liczniki w logu)"
   ]
 }
