@@ -1,13 +1,12 @@
 {
-  "versionCode": 37,
-  "versionName": "1.2.31",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.31/iGOT.apk",
-  "sha256": "8b7d9a5c9a2d6e9006e0eac43c27155730bbfc3a88f85d0f2918ac3f19d50cc4",
-  "rozmiar": 23830494,
+  "versionCode": 38,
+  "versionName": "1.2.32",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.32/iGOT.apk",
+  "sha256": "cf4383a40653dac8f8bdf5c23e42d4e058bdc5317d0c5fd696b9ea73b41b1bb3",
+  "rozmiar": 23834803,
   "opisZmian": [
-    "Wyszukiwanie po nazwach firm i podpowiedzi na zywo",
-    "Kategorie kierowcy: 10 km bez nawigacji, wzdluz trasy z nawigacja",
-    "Listy znikaja po kliknieciu obok",
-    "Pasek postepu: parkingi i stacje tylko do 100 m od trasy"
+    "Strona Wiecej: sam tytul bez podtytulu",
+    "Aktualizacja dziala za pierwszym razem: bez cache, ponowna proba przy bledzie",
+    "Ustawienia: osobny kafelek i kategorie w kafelkach Ekran, Prowadzenie, Dzwiek, Dodatki"
   ]
 }
