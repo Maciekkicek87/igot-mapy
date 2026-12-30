@@ -1,11 +1,12 @@
 {
-  "versionCode": 34,
-  "versionName": "1.2.28",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.28/iGOT.apk",
-  "sha256": "66445e28b2f6c447ce8b44757e90166603ea8d1c5e6f08d70bc99c24ebc07456",
-  "rozmiar": 23502742,
+  "versionCode": 35,
+  "versionName": "1.2.29",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.29/iGOT.apk",
+  "sha256": "1983b7a6c6b686cbf1af4ea25fe5568dbd4d1f909e992e646febeca95254bfa1",
+  "rozmiar": 23801750,
   "opisZmian": [
-    "Kursor trzyma sie drogi, wiekszy horyzont i mocniejsze 3D",
-    "POI z logami w promieniu 3 km (regulacja) i czytelne znaki ograniczen"
+    "Menu w kafelkach i ustawienia: Ekran, Prowadzenie, Dzwiek, Dodatki",
+    "Nowa neonowa plansza startowa z faktycznym paskiem ladowania",
+    "Dzwieki ostrzezen: korek, wypadek, roboty drogowe"
   ]
 }
