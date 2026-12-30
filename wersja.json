@@ -1,12 +1,13 @@
 {
-  "versionCode": 36,
-  "versionName": "1.2.30",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.30/iGOT.apk",
-  "sha256": "486d406956381028e855d46dd45f45cbecb6c2235d19b6b07558dc0364b64539",
-  "rozmiar": 23818206,
+  "versionCode": 37,
+  "versionName": "1.2.31",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.31/iGOT.apk",
+  "sha256": "8b7d9a5c9a2d6e9006e0eac43c27155730bbfc3a88f85d0f2918ac3f19d50cc4",
+  "rozmiar": 23830494,
   "opisZmian": [
-    "Znak limitu z danych mapy i biezace znaki w miejscu",
-    "Wlasna klawiatura iGOT, stylowe banery",
-    "Zarzadzanie mapami w kafelku z podzialem na kraje"
+    "Wyszukiwanie po nazwach firm i podpowiedzi na zywo",
+    "Kategorie kierowcy: 10 km bez nawigacji, wzdluz trasy z nawigacja",
+    "Listy znikaja po kliknieciu obok",
+    "Pasek postepu: parkingi i stacje tylko do 100 m od trasy"
   ]
 }
