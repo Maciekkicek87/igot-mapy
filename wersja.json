@@ -1,12 +1,12 @@
 {
-  "versionCode": 35,
-  "versionName": "1.2.29",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.29/iGOT.apk",
-  "sha256": "1983b7a6c6b686cbf1af4ea25fe5568dbd4d1f909e992e646febeca95254bfa1",
-  "rozmiar": 23801750,
+  "versionCode": 36,
+  "versionName": "1.2.30",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.30/iGOT.apk",
+  "sha256": "486d406956381028e855d46dd45f45cbecb6c2235d19b6b07558dc0364b64539",
+  "rozmiar": 23818206,
   "opisZmian": [
-    "Menu w kafelkach i ustawienia: Ekran, Prowadzenie, Dzwiek, Dodatki",
-    "Nowa neonowa plansza startowa z faktycznym paskiem ladowania",
-    "Dzwieki ostrzezen: korek, wypadek, roboty drogowe"
+    "Znak limitu z danych mapy i biezace znaki w miejscu",
+    "Wlasna klawiatura iGOT, stylowe banery",
+    "Zarzadzanie mapami w kafelku z podzialem na kraje"
   ]
 }
