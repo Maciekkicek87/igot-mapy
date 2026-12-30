@@ -1,11 +1,11 @@
 {
-  "versionCode": 28,
-  "versionName": "1.2.22",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.22/iGOT.apk",
-  "sha256": "e5f460853e7b2c21eed6bdb0d03b109f5c5af1ce43d4e5c9493b5a4fa047950a",
+  "versionCode": 29,
+  "versionName": "1.2.23",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.23/iGOT.apk",
+  "sha256": "fc34a44d61b0c6baddff292918e993da313425a4f56b3b7e0d4aa8be55801e32",
   "rozmiar": 23474070,
   "opisZmian": [
-    "TomTom jako domyslny dostawca map i tras",
-    "Wystarczy wkleic klucz API TomTom w Ustawieniach (Dane i mapy)"
+    "Poprawione gesty mapy: przesuwanie i zoom palcami",
+    "Mapa nie wraca sama po przesunieciu - powrot przyciskiem Centeruj"
   ]
 }
