@@ -1,10 +1,12 @@
 {
-  "versionCode": 39,
-  "versionName": "1.2.33",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.33/iGOT.apk",
-  "sha256": "87337b487bbfb582b07ef3e9d1b0095403a819e7f7e483898efc8bd611bb3839",
-  "rozmiar": 23834803,
+  "versionCode": 40,
+  "versionName": "1.2.34",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.34/iGOT.apk",
+  "sha256": "d3074978d3ba55c3437cec70bffce9d39d12b72ae5687f0ba650f335a7972e06",
+  "rozmiar": 23847310,
   "opisZmian": [
-    "Ustawienia w kategorii Wiecej (nie Szukaj)"
+    "Nowy motyw zmierzchu w prowadzeniu i trybie swobodowym",
+    "Maksymalny widok 3D i poswiata trasy",
+    "Znaki firmowe marek na plakietkach POI"
   ]
 }
