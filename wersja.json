@@ -1,12 +1,11 @@
 {
-  "versionCode": 30,
-  "versionName": "1.2.24",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.24/iGOT.apk",
-  "sha256": "666b9b97e1adb2d54f0926d4c3a21810dfd699d4a99d576e4b368ac29e8ce19c",
+  "versionCode": 31,
+  "versionName": "1.2.25",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.25/iGOT.apk",
+  "sha256": "a8f5fda30409950f314c80662fc77f2184393faa2b645b25b6f37aed217d28e4",
   "rozmiar": 23482262,
   "opisZmian": [
-    "Wyglad ekranu prowadzenia jak na projekcie",
-    "Aplikacja pamieta trase po ponownym uruchomieniu",
-    "Zjazd na parking lub stacje przy autostradzie nie przelicza trasy"
+    "Widok samolotowy na autostradzie - automatyczne oddalenie mapy",
+    "Nowy przelacznik w ustawieniach pozwala go wylaczyc"
   ]
 }
