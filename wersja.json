@@ -1,11 +1,11 @@
 {
-  "versionCode": 32,
-  "versionName": "1.2.26",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.26/iGOT.apk",
-  "sha256": "6ae751eb178e48e895fd036b93a9ee2dc3f72b79ad4a090e7ad9e3a9f85895fa",
-  "rozmiar": 23482262,
+  "versionCode": 33,
+  "versionName": "1.2.27",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.27/iGOT.apk",
+  "sha256": "ca0039661556fa735690534a4dec5ab7a39fd65680a7875a2795b7ffff04a25b",
+  "rozmiar": 23486358,
   "opisZmian": [
-    "Regulacja widoku samolotowego od 3 do 15 km",
-    "Ekran startowy laduje sie do 100 procent przed uruchomieniem"
+    "Ladniejszy interfejs: szklane panele i dopracowana typografia",
+    "Styl zgodny z zaakceptowanym podgladem"
   ]
 }
