@@ -1,12 +1,10 @@
 {
-  "versionCode": 38,
-  "versionName": "1.2.32",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.32/iGOT.apk",
-  "sha256": "cf4383a40653dac8f8bdf5c23e42d4e058bdc5317d0c5fd696b9ea73b41b1bb3",
+  "versionCode": 39,
+  "versionName": "1.2.33",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.33/iGOT.apk",
+  "sha256": "87337b487bbfb582b07ef3e9d1b0095403a819e7f7e483898efc8bd611bb3839",
   "rozmiar": 23834803,
   "opisZmian": [
-    "Strona Wiecej: sam tytul bez podtytulu",
-    "Aktualizacja dziala za pierwszym razem: bez cache, ponowna proba przy bledzie",
-    "Ustawienia: osobny kafelek i kategorie w kafelkach Ekran, Prowadzenie, Dzwiek, Dodatki"
+    "Ustawienia w kategorii Wiecej (nie Szukaj)"
   ]
 }
