@@ -1,11 +1,11 @@
 {
-  "versionCode": 43,
-  "versionName": "1.2.37",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.37/iGOT.apk",
-  "sha256": "775fd996b1d0e73da5ce6eaa556efdf89d76386e327f01f9b47c8e35afc975d5",
+  "versionCode": 44,
+  "versionName": "1.2.38",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.2.38/iGOT.apk",
+  "sha256": "68b4f3b72f3e642e9f729423f75e4d8907ee5596e7778a7416d508a434385646",
   "rozmiar": 23880877,
   "opisZmian": [
-    "Czysta paleta dzienna bez brazowej mgly, grafitowa zabudowa",
-    "Pelne szklo w calym interfejsie jak w projekcie"
+    "Ekran prowadzenia jak koncepcja A2: lukowy predkosciomierz, horyzont zmierzchu",
+    "Poswiata miast noca, mocniejsza poswiata trasy, smukle szklane paski"
   ]
 }
