@@ -1,13 +1,12 @@
 {
-  "versionCode": 51,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.4.0/iGOT.apk",
-  "sha256": "004afc8239bfe26e9ff1aa277adbfbefbf87c2d5fad104a57d7b0e8f24b49725",
-  "rozmiar": 23601199,
+  "versionCode": 52,
+  "versionName": "1.4.1",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.4.1/iGOT.apk",
+  "sha256": "e8cfa58fa297599527ef12a36f41572b2f7eeb28e4f6db1ef5aa548fa39ce2b5",
+  "rozmiar": 23617657,
   "opisZmian": [
-    "Wlasny silnik mapy (etap 1) w trybie POBRANE: pakiety MBTiles czytane wprost w aplikacji, bez serwera kafelkow",
-    "Mapa na caly ekran: usuniety gorny pasek, na mapie zostaje tylko chip baterii",
-    "Przycisk Menu zawsze widoczny na mapie, takze w jezdzie swobodnej",
-    "Blok statusu silnika w zakladce Mapy i aktualizacje"
+    "Zakazy ruchu dla ciężarówek: Polska i Niemcy (niedziele, święta, wakacje) — ostrzeżenie przy planowaniu trasy i godzinę przed zakazem",
+    "Nowy ekran Zakazy ruchu w menu: lista zakazów na 30 dni dla masy z profilu pojazdu",
+    "Przełącznik ostrzeżeń w Ustawienia → Prowadzenie; kraje tras i pozycji z poligonów offline — bez sieci"
   ]
 }
