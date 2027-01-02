@@ -1,15 +1,14 @@
 {
-  "versionCode": 49,
-  "versionName": "1.3.0",
-  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.3.0/iGOT.apk",
-  "sha256": "9da342ee9de6e01013e78e3eb26cf852d5beadfd2d1ed73c8349fff0bc0c1079",
-  "rozmiar": 23552047,
+  "versionCode": 50,
+  "versionName": "1.3.1",
+  "apkUrl": "https://github.com/Maciekkicek87/igot-mapy/releases/download/app-1.3.1/iGOT.apk",
+  "sha256": "1edd0a79fb861a9744ee11b812afdb5293d09378e3501b3c61ce8681eba74a89",
+  "rozmiar": 23543855,
   "opisZmian": [
-    "Jeden interfejs w stylu klasycznej nawigacji — pozostałe skórki usunięte",
-    "Motyw jasny i ciemny (Ustawienia → Ekran: Jasny / Ciemny / Automatycznie)",
-    "Pobrane mapy jako domyślne źródło; mapy online jako opcja do włączenia",
-    "Nowy ekran startowy: pasek ładowania ok. 5 s z procentami",
-    "Okrągła bańka prędkości, menu z polem szukania i zielonym przyciskiem Jedź",
-    "Bez symulacji GPS — tylko prawdziwa pozycja urządzenia"
+    "Nowy ciemny interfejs o wysokim kontrascie (jeden wyglad, bez wyboru motywu)",
+    "Usunieta stala szyna boczna - menu przez zielony przycisk Menu, dodany kafelek Podroz",
+    "Mocna ciemna paleta mapy offline i online: pomaranczowe autostrady, zolte drogi glowne, grubsze linie",
+    "Poprawiony kontrast calego chromu - koniec bialego tekstu na bialym tle",
+    "Banka predkosci: czarna z grubym bialym pierscieniem"
   ]
 }
